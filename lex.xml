@@ -2,23 +2,27 @@
 <lexicon version="1.0" alphabet="ipa" xml:lang="en-US"
          xmlns="http://www.w3.org/2005/01/pronunciation-lexicon">
   <lexeme>
-    <grapheme>Mevon</grapheme>
-    <alias>Sandwich</alias>
+    <grapheme>Mevvon</grapheme>
+    <alias>Mevvon</alias>
   </lexeme>
   <lexeme>
-    <grapheme>Hello</grapheme>
-    <alias>Goodbye</alias>
+    <grapheme>Alysse</grapheme>
+    <alias>Ah-liss-se</alias>
   </lexeme>
   <lexeme>
-    <grapheme>Luu</grapheme>
-    <alias>Zebra</alias>
+    <grapheme>Pica</grapheme>
+    <alias>Pee-kah</alias>
   </lexeme>
   <lexeme>
-    <grapheme>Plop</grapheme>
-    <alias>Kaboom</alias>
+    <grapheme>Aolfo</grapheme>
+    <alias>Ah-ol-pho</alias>
   </lexeme>
   <lexeme>
-    <grapheme>curse</grapheme>
+    <grapheme>Sera</grapheme>
+    <alias>Sae-ra</alias>
+  </lexeme>
+  <lexeme>
+    <grapheme>banana</grapheme>
     <phoneme>bəˈnænə</phoneme>
   </lexeme>
 </lexicon>
